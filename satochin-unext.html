@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>さとちんの沼遍歴 2025｜U-NEXT</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root {
+  --purple: #7c6dff;
+  --pink: #ff6d9f;
+  --gold: #ffd86d;
+  --teal: #6dffda;
+  --bg: #0a0a16;
+  --card-bg: #12122a;
+  --text: #e8e8f0;
+  --muted: #7777aa;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: -apple-system, "Helvetica Neue", "Hiragino Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── HERO ── */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 80px 24px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 20% 20%, rgba(124,109,255,.22) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 40% at 80% 70%, rgba(255,109,159,.18) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 50% at 50% 100%, rgba(109,255,218,.12) 0%, transparent 70%);
+}
+
+.stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 10% 15%, rgba(255,255,255,.6) 0%, transparent 100%),
+    radial-gradient(1px 1px at 30% 40%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 55% 20%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 70% 60%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 85% 30%, rgba(255,255,255,.5) 0%, transparent 100%),
+    radial-gradient(1px 1px at 20% 75%, rgba(255,255,255,.4) 0%, transparent 100%),
+    radial-gradient(1px 1px at 90% 80%, rgba(255,255,255,.3) 0%, transparent 100%),
+    radial-gradient(1px 1px at 45% 90%, rgba(255,255,255,.5) 0%, transparent 100%);
+}
+
+.hero-inner { position: relative; z-index: 1; max-width: 700px; }
+
+.hero-eyebrow {
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--purple);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.hero-title {
+  font-size: clamp(36px, 8vw, 80px);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-title .name {
+  background: linear-gradient(135deg, #fff 0%, #c8b8ff 40%, var(--pink) 80%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-title .sub {
+  display: block;
+  font-size: clamp(20px, 4vw, 40px);
+  font-weight: 600;
+  color: #8888bb;
+  margin-top: 8px;
+}
+
+.hero-desc {
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.hero-desc em {
+  color: var(--pink);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-num {
+  font-size: 40px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--gold), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+.scroll-hint {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 2px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.scroll-hint::after {
+  content: "↓";
+  font-size: 20px;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* ── NARRATIVE ── */
+.narrative {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.narrative-quote {
+  font-size: clamp(22px, 4vw, 36px);
+  font-weight: 700;
+  line-height: 1.6;
+  color: #ccc;
+  position: relative;
+}
+
+.narrative-quote::before {
+  content: "❝";
+  font-size: 80px;
+  color: rgba(124,109,255,.2);
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  font-family: Georgia, serif;
+}
+
+.narrative-quote span {
+  color: var(--purple);
+}
+
+/* ── SECTION ── */
+.section {
+  padding: 80px 20px;
+}
+
+.section-header {
+  max-width: 1280px;
+  margin: 0 auto 48px;
+  display: flex;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.section-tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--purple);
+  background: rgba(124,109,255,.12);
+  border: 1px solid rgba(124,109,255,.3);
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: clamp(26px, 5vw, 44px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.section-count {
+  font-size: 14px;
+  color: var(--muted);
+  margin-left: auto;
+  padding-bottom: 6px;
+}
+
+/* Section accent colors */
+.section--china .section-tag { color: #ff9f6d; background: rgba(255,159,109,.1); border-color: rgba(255,159,109,.3); }
+.section--china .section-title { background: linear-gradient(135deg, #fff, #ffc8a8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.section--korea .section-tag { color: var(--pink); background: rgba(255,109,159,.1); border-color: rgba(255,109,159,.3); }
+.section--korea .section-title { background: linear-gradient(135deg, #fff, #ffb8d0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.section--anime .section-tag { color: var(--teal); background: rgba(109,255,218,.1); border-color: rgba(109,255,218,.3); }
+.section--anime .section-title { background: linear-gradient(135deg, #fff, #a8fff0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.section--other .section-tag { color: var(--gold); background: rgba(255,216,109,.1); border-color: rgba(255,216,109,.3); }
+.section--other .section-title { background: linear-gradient(135deg, #fff, #ffe8a8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.08), transparent);
+  margin: 0 20px;
+}
+
+/* ── GRID ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* ── CARD ── */
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.06);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px rgba(0,0,0,.7), 0 0 0 1px rgba(124,109,255,.4);
+  border-color: rgba(124,109,255,.4);
+}
+
+.thumb-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  background: #1a1a30;
+}
+
+.thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s ease;
+}
+
+.card:hover .thumb { transform: scale(1.1); }
+
+.ep-badge {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background: rgba(0,0,0,.8);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  border: 1px solid rgba(255,255,255,.15);
+}
+
+.play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity .2s;
+  font-size: 44px;
+}
+
+.card:hover .play-overlay { opacity: 1; }
+
+.card-body {
+  padding: 14px 16px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #ccc;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  transition: color .2s;
+}
+
+.card:hover .card-title { color: #fff; }
+
+.card-comment {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+  flex: 1;
+}
+
+.card-comment .emoji { font-size: 14px; margin-right: 4px; }
+
+.noma-meter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.noma-label {
+  font-size: 10px;
+  color: var(--muted);
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.noma-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.1);
+  border: 1px solid rgba(255,255,255,.15);
+  transition: background .2s;
+}
+
+.dot.on { background: var(--dot-color, var(--purple)); border-color: transparent; }
+
+/* ── BANNER ── */
+.banner {
+  max-width: 1280px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.banner-inner {
+  background: linear-gradient(135deg, rgba(124,109,255,.15), rgba(255,109,159,.1));
+  border: 1px solid rgba(124,109,255,.25);
+  border-radius: 20px;
+  padding: 40px 48px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.banner-text { flex: 1; min-width: 200px; }
+
+.banner-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.banner-body {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.banner-emoji {
+  font-size: 64px;
+  flex-shrink: 0;
+}
+
+/* ── FOOTER ── */
+footer {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid rgba(255,255,255,.05);
+}
+
+footer .heart { color: var(--pink); }
+footer a { color: var(--purple); text-decoration: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 600px) {
+  .hero-stats { gap: 20px; }
+  .banner-inner { padding: 28px 24px; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="stars"></div>
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow">U-NEXT × さとちん</p>
+    <h1 class="hero-title">
+      <span class="name">さとちんの</span>
+      <span class="sub">沼遍歴まとめ 2025</span>
+    </h1>
+    <p class="hero-desc">
+      中国時代劇に<em>泣かされ</em>、韓国ドラマに<em>ときめき</em>、<br>
+      気づけば深夜2時——そんな愛しい記録たち。
+    </p>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">38</div>
+        <div class="stat-label">作品</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">21</div>
+        <div class="stat-label">中国ドラマ</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">8</div>
+        <div class="stat-label">韓国ドラマ</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">10</div>
+        <div class="stat-label">アニメ</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<!-- ── QUOTE ── -->
+<div class="narrative">
+  <p class="narrative-quote">
+    「最終話」まで見た作品があるということは、<br>
+    <span>ちゃんと心を動かされた</span>ということだ。
+  </p>
+</div>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════
+     中国ドラマ
+══════════════════════════════════════ -->
+<section class="section section--china">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Chinese Drama</div>
+      <h2 class="section-title">🏯 中国ドラマの沼</h2>
+    </div>
+    <span class="section-count">21作品</span>
+  </div>
+  <div class="grid">
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0185140','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0185140/ED00642021/MLDZw_ED00642021.png" alt="柳舟恋記" loading="lazy">
+        <span class="ep-badge">最終話 ✓</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">柳舟恋記 ～皇子とかりそめの花嫁～</p>
+        <p class="card-comment"><span class="emoji">🎉</span>完走おめでとう自分！かりそめのはずが本気になっていくの、もう王道すぎてずるい。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0164781','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0164781/ED00608162/IxlOa_ED00608162.png" alt="長相思" loading="lazy">
+        <span class="ep-badge">第21話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">長相思</p>
+        <p class="card-comment"><span class="emoji">💔</span>三角関係が切なすぎて心が痛い。誰も幸せにならないのわかってても見てしまう。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0225747','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0225747/ED00699567/eAzGP_ED00699567.png" alt="愛なんて、ただそれだけのこと" loading="lazy">
+        <span class="ep-badge">第38話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">愛なんて、ただそれだけのこと</p>
+        <p class="card-comment"><span class="emoji">😤</span>38話まで見てるの自分でも引く。タイトルと裏腹に愛が重すぎるやつ。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0071575','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0071575/ED00379800/6HXzf_ED00379800.png" alt="キミだけのヒーローになりたい" loading="lazy">
+        <span class="ep-badge">第40話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">キミだけのヒーローになりたい</p>
+        <p class="card-comment"><span class="emoji">🦸</span>40話！これは完全に生活の一部になってた時期のやつ。お疲れ様でした自分。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0148735','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0148735/ED00576401/6ojIu_ED00576401.png" alt="始まりは君の嘘" loading="lazy">
+        <span class="ep-badge">36話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">始まりは君の嘘</p>
+        <p class="card-comment"><span class="emoji">🫀</span>タイトルから切ない匂いしかしない。36話まで信じてついてきた自分、偉い。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0065440','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0065440/ED00351563/XSmi2_ED00351563.png" alt="家族の名において" loading="lazy">
+        <span class="ep-badge">第32話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">家族の名において</p>
+        <p class="card-comment"><span class="emoji">👨‍👩‍👧‍👦</span>義理の家族ものは泣くってわかってても見てしまう病。号泣回確定のやつ。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0068756','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0068756/ED00367108/owN7z_ED00367108.png" alt="流れ星" loading="lazy">
+        <span class="ep-badge">第5話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">流れ星</p>
+        <p class="card-comment"><span class="emoji">🌠</span>タイトルが詩的すぎてズルい。切なさ確定の匂いがプンプンする。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0242042','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0242042/ED00725817/zYSn6_ED00725817.png" alt="花渓記" loading="lazy">
+        <span class="ep-badge">第2話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">花渓記＜かけいき＞～君が空から舞い降りて～</p>
+        <p class="card-comment"><span class="emoji">🌸</span>仙侠もの特有の衣装の美しさよ…。「空から舞い降りて」のロマン感たまらん。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0060435','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0060435/ED00332078/Epnv0_ED00332078.png" alt="花の都に虎われて" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">花の都に虎われて～The Romance of Tiger and Rose～</p>
+        <p class="card-comment"><span class="emoji">🐯</span>コメディ系逆ハーレム！タイトルのセンスに負けた。軽めに見られる系。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0170731','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0170731/ED00619476/4VLd5_ED00619476.png" alt="ひそかな恋模様は、曇りのち晴れ" loading="lazy">
+        <span class="ep-badge">第23話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ひそかな恋模様は、曇りのち晴れ</p>
+        <p class="card-comment"><span class="emoji">☀️</span>タイトルが天気予報みたいで好き。23話まで晴れを信じ続けた記録。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0243981','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0243981/ED00729524/ZZrCo_ED00729524.png" alt="永夜星河" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">永夜星河（えいやせいが）～シークレット・ラブミッション～</p>
+        <p class="card-comment"><span class="emoji">🕵️</span>スパイ×ラブというジャンルの組み合わせが強すぎる。これは確実に続きが気になる。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0100255','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0100255/ED00506695/7ZYet_ED00506695.png" alt="そして救いの星が輝いた" loading="lazy">
+        <span class="ep-badge">第17話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">そして救いの星が輝いた</p>
+        <p class="card-comment"><span class="emoji">⭐</span>タイトルが希望に満ちてて好感度高い。17話、ちゃんと星を信じてる。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0158679','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0158679/ED00593374/UkcFc_ED00593374.png" alt="紅梅詩" loading="lazy">
+        <span class="ep-badge">#1</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">紅梅詩～王宮に駆ける真実の愛～</p>
+        <p class="card-comment"><span class="emoji">🌺</span>王宮ものは衣装と陰謀のセットが魅力。「真実の愛」を見つけに王宮へ。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0242047','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0242047/ED00725938/NkLP5_ED00725938.png" alt="長風渡" loading="lazy">
+        <span class="ep-badge">第3話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">長風渡 ～あなたと綴る、運命の縁～</p>
+        <p class="card-comment"><span class="emoji">🍃</span>「運命の縁」というワードに弱すぎる問題。風の流れに乗って吸い込まれた。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0164424','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0164424/ED00607101/RAdTg_ED00607101.png" alt="楽游原" loading="lazy">
+        <span class="ep-badge">16話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">楽游原</p>
+        <p class="card-comment"><span class="emoji">🏔️</span>タイトルのシンプルさが気になる。16話、どんな世界を旅しているのか。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0086759','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0086759/ED00446920/uGMTt_ED00446920.png" alt="三番目の花婿" loading="lazy">
+        <span class="ep-badge">第4回</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">三番目の花婿～Choice Husband～</p>
+        <p class="card-comment"><span class="emoji">💍</span>「三番目」というランキング感が気になりすぎる。一番じゃないのが逆にリアル。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0271502','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0271502/ED00768566/rCvEF_ED00768566.png" alt="宇宙をあげる" loading="lazy">
+        <span class="ep-badge">第3話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">宇宙をあげる</p>
+        <p class="card-comment"><span class="emoji">🚀</span>「宇宙をあげる」って台詞、言われてみたい一生。スケールのでかいプロポーズ感。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0241550','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0241550/ED00724818/7yrTW_ED00724818.png" alt="夜明けの恋人たち" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">夜明けの恋人たち～Love in the Wind～</p>
+        <p class="card-comment"><span class="emoji">🌅</span>夜明け前の静けさと恋愛の組み合わせ、エモすぎる。第1話の引きに負けた。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0197433','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0197433/ED00661009/r2LAG_ED00661009.png" alt="わたしの完璧な秘書" loading="lazy">
+        <span class="ep-badge">第22話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">わたしの完璧な秘書</p>
+        <p class="card-comment"><span class="emoji">💼</span>できる秘書ものはご褒美コンテンツ。22話、完璧な関係が崩れていく過程が好き。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0231306','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0231306/ED00706480/A2gIr_ED00706480.png" alt="華麗なる契約結婚" loading="lazy">
+        <span class="ep-badge">第16話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">華麗なる契約結婚</p>
+        <p class="card-comment"><span class="emoji">📝</span>契約→本気になる流れ、何度見ても新鮮なのはなぜ。「華麗なる」のつき方が好き。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0145001','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0145001/ED00568066/Luy17_ED00568066.png" alt="ロマンスの降る街" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ロマンスの降る街</p>
+        <p class="card-comment"><span class="emoji">🌧️</span>ロマンスが「降る」の表現よ。雨の日に見たくなる感じがある。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:#ff9f6d">
+            <div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- BANNER -->
+<div class="banner">
+  <div class="banner-inner">
+    <div class="banner-text">
+      <p class="banner-title">📊 さとちんの中国ドラマ傾向</p>
+      <p class="banner-body">
+        38作品中<strong>21作品</strong>が中国ドラマ。<br>
+        「仮初めの関係→本気」「王宮×陰謀」「切ない三角関係」の三大沼に完全にハマっている。<br>
+        しかも長編（30話超）でも怯まない強靭なメンタル、尊敬します。
+      </p>
+    </div>
+    <div class="banner-emoji">🫡</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     韓国ドラマ
+══════════════════════════════════════ -->
+<section class="section section--korea">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Korean Drama</div>
+      <h2 class="section-title">🌸 韓国ドラマのときめき</h2>
+    </div>
+    <span class="section-count">8作品</span>
+  </div>
+  <div class="grid">
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0198732','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0198732/ED00662908/ZWvVd_ED00662908.png" alt="この結婚は社内秘で" loading="lazy">
+        <span class="ep-badge">15話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">この結婚は社内秘で</p>
+        <p class="card-comment"><span class="emoji">🤫</span>社内恋愛を隠しながら結婚してるって設定が最高にドキドキ。バレそうでバレない緊張感！</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0226715','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0226715/ED00700661/OzulJ_ED00700661.png" alt="かけがえのない私のスター" loading="lazy">
+        <span class="ep-badge">第12話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">かけがえのない私のスター</p>
+        <p class="card-comment"><span class="emoji">⭐</span>アイドル×一般人ロマンス。「かけがえのない」って言われてみたい欲が刺激される。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0227832','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0227832/ED00702231/rpSgs_ED00702231.png" alt="偶然かな。" loading="lazy">
+        <span class="ep-badge">第6話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">偶然かな。</p>
+        <p class="card-comment"><span class="emoji">🤔</span>タイトルの「。」の句点が好き。「偶然かな」じゃなくて「偶然かな。」なのが絶妙。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0238261','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0238261/ED00717939/0dFaR_ED00717939.png" alt="優しい女 プ・セミ" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">優しい女 プ・セミ</p>
+        <p class="card-comment"><span class="emoji">🌷</span>「優しい女」という響きに惹かれる。プ・セミという名前の人物がどんな優しさを持つのか。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0088694','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://metac.nxtv.jp/img/info/video/0001512/tit/14830/14830_2101893.jpg" alt="モニタリング" loading="lazy">
+        <span class="ep-badge">2025/11/6放送</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ニンゲン観察バラエティ モニタリング</p>
+        <p class="card-comment"><span class="emoji">📹</span>ドラマの合間にバラエティで一息！人間観察の視点がドラマ見慣れた目で見ると面白い。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0027183','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/eps/00141/ED00141679.png" alt="ミス・ワイフ" loading="lazy">
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ミス・ワイフ</p>
+        <p class="card-comment"><span class="emoji">👰</span>女性が男性に扮する入れ替わりコメディ系？「ミス」と「ワイフ」の矛盾感が楽しい。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0013298','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/eps/00058/ED00058571.png" alt="のだめカンタービレ 最終楽章 前編" loading="lazy">
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">のだめカンタービレ 最終楽章 前編</p>
+        <p class="card-comment"><span class="emoji">🎹</span>日本映画の名作！のだめとチアキ先輩の関係はいつ見ても最高。前編だけで終わらないはず。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--pink)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════
+     アニメ
+══════════════════════════════════════ -->
+<section class="section section--anime">
+  <div class="section-header">
+    <div>
+      <div class="section-tag">Anime</div>
+      <h2 class="section-title">⚔️ アニメ枠の実力派たち</h2>
+    </div>
+    <span class="section-count">10作品</span>
+  </div>
+  <div class="grid">
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0091755','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0091755/ED00480648/4uZOi_ED00480648.png" alt="薬屋のひとりごと" loading="lazy">
+        <span class="ep-badge">#22</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">薬屋のひとりごと 第1期</p>
+        <p class="card-comment"><span class="emoji">🧪</span>後宮×薬師×謎解き、全部好きな要素しかない。22話まで来てるのは本物の証拠。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0091754','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0091754/ED00479782/2QCRH_ED00479782.png" alt="葬送のフリーレン" loading="lazy">
+        <span class="ep-badge">#3</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">葬送のフリーレン</p>
+        <p class="card-comment"><span class="emoji">🧝</span>社会現象になった名作。エルフが過去を振り返りながら歩く話なのに、なぜかずっと泣ける。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0096083','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0096083/ED00496131/N1kjp_ED00496131.png" alt="ダンジョン飯" loading="lazy">
+        <span class="ep-badge">第2話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ダンジョン飯</p>
+        <p class="card-comment"><span class="emoji">🍳</span>モンスターを食べるという発想の勝利。グルメ×冒険という最強の組み合わせ。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0163171','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0163171/ED00613790/RJYmV_ED00613790.png" alt="SAKAMOTO DAYS" loading="lazy">
+        <span class="ep-badge">#8</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">SAKAMOTO DAYS</p>
+        <p class="card-comment"><span class="emoji">🔫</span>元伝説の殺し屋が家族のために戦う話、設定だけで強すぎる。アクションもキャラも全部良い。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0087601','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0087601/ED00508355/dGPfg_ED00508355.png" alt="無職転生Ⅱ" loading="lazy">
+        <span class="ep-badge">第18話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">無職転生Ⅱ ～異世界行ったら本気だす～</p>
+        <p class="card-comment"><span class="emoji">💪</span>「本気だす」のタイトルが愛しすぎる。1期から追ってるなら18話まで来て当然の完走力。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0045516','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0045516/ED00293645/969pH_ED00293645.png" alt="ハイキュー!! TO THE TOP" loading="lazy">
+        <span class="ep-badge">#21</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">ハイキュー!! TO THE TOP</p>
+        <p class="card-comment"><span class="emoji">🏐</span>スポーツものって見始めたら止まらないやつ。21話、試合の熱量がすごい。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0234939','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/thumbnail/sakuhin/SID0234939/ED00718532/FnB9h_ED00718532.png" alt="とんでもスキルで異世界放浪メシ2" loading="lazy">
+        <span class="ep-badge">第20話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">とんでもスキルで異世界放浪メシ2</p>
+        <p class="card-comment"><span class="emoji">🍖</span>タイトルの「とんでもスキル」感と食事描写のギャップが癒し。20話、まだまだ旅は続く。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0037289','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/eps/00213/ED00213098.png" alt="転生したらスライムだった件" loading="lazy">
+        <span class="ep-badge">第19話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">転生したらスライムだった件</p>
+        <p class="card-comment"><span class="emoji">💧</span>異世界転生の先駆け的存在。スライムなのに最強なギャップがたまらない長編シリーズ。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0032789','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/eps/00183/ED00183598.png" alt="オーバーロードII" loading="lazy">
+        <span class="ep-badge">第1話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">オーバーロードII</p>
+        <p class="card-comment"><span class="emoji">💀</span>ダークファンタジーの雄。主人公が最強の魔王という倒錯した設定が癖になる。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" onclick="window.open('https://video.unext.jp/title/SID0030083','_blank')">
+      <div class="thumb-wrap">
+        <img class="thumb" src="https://imgc.nxtv.jp/img/info/eps/00164/ED00164571.png" alt="あたしンち" loading="lazy">
+        <span class="ep-badge">第2話</span>
+        <div class="play-overlay">▶</div>
+      </div>
+      <div class="card-body">
+        <p class="card-title">あたしンち</p>
+        <p class="card-comment"><span class="emoji">🏠</span>ここにいた！懐かし枠。深夜に見るのんびりした日常アニメ、心の洗浄機みたいな存在。</p>
+        <div class="noma-meter">
+          <span class="noma-label">沼度</span>
+          <div class="noma-dots" style="--dot-color:var(--teal)">
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FINAL BANNER -->
+<div class="banner">
+  <div class="banner-inner">
+    <div class="banner-text">
+      <p class="banner-title">🏆 2025年 さとちん賞（勝手に認定）</p>
+      <p class="banner-body">
+        <strong>最多話数賞</strong>：キミだけのヒーローになりたい（第40話）<br>
+        <strong>完走おめでとう賞</strong>：柳舟恋記（最終話！）<br>
+        <strong>泣いた回数最多賞</strong>：おそらく家族の名において<br>
+        <strong>ジャンル多様賞</strong>：中国時代劇〜異世界アニメまでカバーする守備範囲の広さ
+      </p>
+    </div>
+    <div class="banner-emoji">🏆</div>
+  </div>
+</div>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>このページは <a href="https://video.unext.jp" target="_blank">U-NEXT</a> の視聴履歴から、愛を込めて作られました</p>
+  <p style="margin-top: 8px;">さとちんの沼活を今後も <span class="heart">♥</span> 応援しています</p>
+</footer>
+
+</body>
+</html>
